@@ -1,0 +1,19 @@
+[project]
+name = "iot-miniproject"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "aiomqtt>=2.4.0",
+    "dotenv>=0.9.9",
+    "influxdb-client>=1.49.0",
+    "kafka-python>=2.2.15",
+    "numpy>=2.3.3",
+    "paho-mqtt==2.1.0",
+    "pandas>=2.3.2",
+    "pykafka>=2.8.0",
+    "quixstreams>=3.22.0",
+    "scikit-learn>=1.7.2",
+    "seaborn>=0.13.2",
+]
